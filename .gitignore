@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.pt
+*.pth
+*.onnx
+*.db
+*.sqlite
+*.sqlite3
+ignored_zones.json
+runs/
+dataset/
+*.log

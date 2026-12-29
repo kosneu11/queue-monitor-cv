@@ -1,0 +1,11 @@
+# Dataset configuration for Ultralytics YOLO fine-tuning
+# Source dataset: Roboflow Universe "final-queue-length-wait" v3 (CC BY 4.0, 576 images)
+# https://universe.roboflow.com/scorecard/final-queue-length-wait-v9mld/dataset/3
+
+path: ./dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['person']
